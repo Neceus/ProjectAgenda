@@ -1,2 +1,5 @@
-while 1 == 1:
-    print("This is an infinite loop example.")
+counter = 0
+
+while counter <= 10:
+    print(counter)
+    counter = counter + 1
