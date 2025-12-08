@@ -1,0 +1,3 @@
+| nick | 98433-2922 | nick@email.com | Warsaw Avenue, 1945 |
+| dmitry | 98765-4321 | dmitry@email.com | Chernobyl Street, 420 |
+| ana | 98420-0666 | ana@email.com | Hiroshima Street, 1945 |
